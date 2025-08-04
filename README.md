@@ -10,7 +10,7 @@
 
 # 💫 About Me:
 
-🔭 I’m currently pursuing my **Masters in Information Systems** at San Diego State University. (GPA: 3.8/4.0).
+🔭 I have completed my **Masters in Information Systems** at San Diego State University. (GPA: 3.6/4.0).
 
 🌱 Actively exploring opportunities in **Product Management**, **Business Analytics**, **Project Management**, and **Data Analytics**.
 
