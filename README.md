@@ -1,7 +1,19 @@
 
-<h1 align="center">Hi, 👋 I am Adhoksh Sonawane</h1>
-<h3 align="center">A passionate Information Systems graduate student, aspiring Product Manager, Business Analyst, and a results-driven leader..</h3>
+<h1 align="center">Hi 👋, I'm Adhoksh Sonawane</h1>
 
+<h3 align="center">
+Business & Data Analyst | Product Analytics | Business Intelligence | Applied AI
+</h3>
+
+<p align="center">
+MS in Information Systems | San Diego State University | CSPO
+</p>
+
+<p align="center">
+Building data-driven solutions that connect business requirements,
+analytics, enterprise systems, automation, and AI to solve
+real-world business problems.
+</p>
 <p align="left"> 
   <a href="https://linkedin.com/in/adhokshs" target="_blank">
     <img src="https://img.shields.io/badge/-Adhoksh%20Sonawane-blue?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn Profile" />
